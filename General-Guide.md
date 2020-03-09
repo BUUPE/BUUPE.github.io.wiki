@@ -1,9 +1,10 @@
-The UPE Website & combined WebFront is composed of a react-app front-end and an Express React.js app for back-end. The two work in tandem to provide the best experience both on the public website side as well as the members-only section of the website.
+## Main Pages
+### Front-End
+- `App.js` - This file is only used to set up the Router Switch that is the backbone of the App
+- `index.js` - As it dictates, this is the main file in a React App, however, we only use it to render the App
+### Back-End
+- `index.js` - This is the file that runs EVERY backend component as of now
 
-The app utilizes Axios to communicate between front-end and back-end and a PostgreSQL database to store all the data for members/users/events/projects and all else. It also makes use of the SendGrid API to handle emails in and out of the app.
-
-If you need to interact directly with the hosting environment for the app contact one of the codeowners to get the information required for it.
- 
 <br>
 
 ## How to Run
