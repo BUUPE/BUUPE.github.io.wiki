@@ -4,7 +4,7 @@
 - [General Guide](https://github.com/vitorvicente/UPEWebsite/wiki/General-Guide)
 - [Main Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
   - [Styling](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Styling)
-  - Pages
+  - [Pages](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Pages)
   - Components
     - Members
     - Contact
