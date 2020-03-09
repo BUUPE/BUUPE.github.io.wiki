@@ -10,7 +10,6 @@ This Wiki serves as a complete documentation for the project of UPE's combined W
 - [General Guide](https://github.com/vitorvicente/UPEWebsite/wiki/General-Guide)
 - [Main Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
   - [Styling](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Styling)
-  - Routing
   - Pages
   - Components
     - Members
