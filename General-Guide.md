@@ -30,3 +30,8 @@ Each of these sections has its own Wiki page that goes further into detail into 
 - All files must be in `./assets/{FILETYPE}/`, make sure to read the guide for the specific implementation before naming the files, they tend to have conventions
 - Spacing in css files follows a 4-space tab, while in js files it follows a 2-space tab, please use this spacing style so the code is consistent
 - When building HTML components, please make use of react-strap and react-bootstrap components to make the code more consistent, especially the use of `<Container>`, `<Row>` and `<Col>` to make sure the content is appropriately displayed on every device
+
+<br>
+
+## Routing
+All page routes are defined under `./constants/routes`. All main website routes are directly under the domain, meaning that they are accessible via `upe.bu.edu/...`, meanwhile all routes for the Member Website are under `../panel`, while EBoard admin routes are under `.../EBoard`.
