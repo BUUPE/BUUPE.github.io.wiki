@@ -1,0 +1,14 @@
+- Home
+- Guides
+  - Installation & Setup
+  - How to contribute
+- Main Website
+  - Styling
+  - Components/Pages
+    - Contact Form
+    - Events Calendar
+    - Member List
+- API
+  - getClasses
+  - getEvents
+  - contactForm
