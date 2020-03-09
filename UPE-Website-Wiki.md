@@ -1,5 +1,3 @@
-# UPE Website Wiki
-
 This Wiki serves as a complete documentation for the project of UPE's combined WebFront! Before you start contributing towards the project make sure you read the Installation & Setup pages, alongside the How to Contribute guide.
 
 
@@ -7,10 +5,12 @@ This Wiki serves as a complete documentation for the project of UPE's combined W
 
 - Installation & Setup
 - How to Contribute
+- General Guide
 - Main Website
   - Styling
   - Routing
-  - Components/Pages
+  - Pages
+  - Components
     - Member List
     - Contact Form
     - Events Calendar
