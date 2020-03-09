@@ -5,7 +5,4 @@
 - [Main Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
   - [Styling](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Styling)
   - [Pages](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Pages)
-  - Components
-    - Members
-    - Contact
-    - Events
+  - [Components](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Components)
