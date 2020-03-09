@@ -3,7 +3,7 @@
 - [How to Contribute](https://github.com/vitorvicente/UPEWebsite/wiki/How-to-Contribute)
 - [General Guide](https://github.com/vitorvicente/UPEWebsite/wiki/General-Guide)
 - [Main Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
-  - Styling
+  - [Styling](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Styling)
   - Routing
   - Pages
   - Components
