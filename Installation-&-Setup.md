@@ -32,10 +32,5 @@ In order to do this, you should first create a test.env file in the main directo
 
 Finally, open up this new file with your preferred code-editor and paste the needed data. To get this data contact one of the codeowners.
 
-## How to Run
-In order to run the local code (ie: just the front-end) open whatever terminal you prefer, navigate to the project folder, and run `yarn start`, this will open the react-app at localhost:3000. 
-
-If you want to run any back-end code, including fetching from databases etc, you'll need to open another terminal, navigate to the folder and run `yarn server`. This will allow for instant updates for both front-end and back-end.
-
 ## Next Step
 Once you have everything ready, move onto setting up `git flow`, the tutorial for that can be found in the How to Contribute guide.
