@@ -16,9 +16,5 @@ This Wiki serves as a complete documentation for the project of UPE's combined W
     - Events Calendar
 - API
   - getClasses
-    - Alpha
-    - Beta
-    - Gamma
-    - Delta
   - getEvents
   - contactForm
