@@ -10,7 +10,3 @@
     - Members
     - Contact
     - Events
-- API
-  - getClasses
-  - getEvents
-  - contactForm
