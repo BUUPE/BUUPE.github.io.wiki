@@ -4,7 +4,7 @@ This Wiki serves as a complete documentation for the project of UPE's combined W
 
 ## Wiki Pages
 
-- [Home](https://github.com/vitorvicente/UPEWebsite/wiki/UPE-Website-Wiki)
+- [Home](https://github.com/vitorvicente/UPEWebsite/wiki)
 - [Installation & Setup](https://github.com/vitorvicente/UPEWebsite/wiki/Installation-&-Setup)
 - [How to Contribute](https://github.com/vitorvicente/UPEWebsite/wiki/How-to-Contribute)
 - [General Guide](https://github.com/vitorvicente/UPEWebsite/wiki/General-Guide)
@@ -13,10 +13,6 @@ This Wiki serves as a complete documentation for the project of UPE's combined W
   - Routing
   - Pages
   - Components
-    - Member List
-    - Contact Form
-    - Events Calendar
-- API
-  - getClasses
-  - getEvents
-  - contactForm
+    - Members
+    - Contact
+    - Events
