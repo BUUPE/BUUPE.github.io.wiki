@@ -2,7 +2,7 @@
 - [Installation & Setup](https://github.com/vitorvicente/UPEWebsite/wiki/Installation-&-Setup)
 - [How to Contribute](https://github.com/vitorvicente/UPEWebsite/wiki/How-to-Contribute)
 - [General Guide](https://github.com/vitorvicente/UPEWebsite/wiki/General-Guide)
-- Main Website
+- [Main Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
   - Styling
   - Routing
   - Pages
