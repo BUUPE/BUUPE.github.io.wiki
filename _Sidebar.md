@@ -7,9 +7,9 @@
   - Routing
   - Pages
   - Components
-    - Member List
-    - Contact Form
-    - Events Calendar
+    - Members
+    - Contact
+    - Events
 - API
   - getClasses
   - getEvents
