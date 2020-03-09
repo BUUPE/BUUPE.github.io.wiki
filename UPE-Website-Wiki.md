@@ -3,7 +3,8 @@ This Wiki serves as a complete documentation for the project of UPE's combined W
 
 ## Wiki Pages
 
-- Installation & Setup
+- [Home](https://github.com/vitorvicente/UPEWebsite/wiki/UPE-Website-Wiki)
+- [Installation & Setup](https://github.com/vitorvicente/UPEWebsite/wiki/Installation-&-Setup)
 - How to Contribute
 - General Guide
 - Main Website
