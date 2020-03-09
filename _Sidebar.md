@@ -1,13 +1,14 @@
-- Home
-- Guides
-  - Installation & Setup
-  - How to contribute
+- Installation & Setup
+- How to Contribute
+- General Guide
 - Main Website
   - Styling
-  - Components/Pages
+  - Routing
+  - Pages
+  - Components
+    - Member List
     - Contact Form
     - Events Calendar
-    - Member List
 - API
   - getClasses
   - getEvents
