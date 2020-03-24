@@ -1,4 +1,4 @@
-In order to allow multiple people to participate in the improvement of this project, we are making use of git-flow alongside specific enforced rules on Pull Requests. Before you even start making changes make sure you setup git-flow as described bellow
+In order to allow multiple people to participate in the improvement of this project, we are making use of git-flow alongside specific enforced rules on Pull Requests. Before you even start making changes make sure you setup git-flow as described below.
 
 <br>
 
@@ -14,32 +14,7 @@ If you're on windows make sure you have [Cygwin](https://cygwin.com/install.html
 <br>
 
 ## Setup
-Next up, head to the repository where you cloned the project and start the GitFlow as follows:
-```
-git remote add origin https://github.com/vitorvicente/UPEWebsite`
-git checkout -u origin dev
-```
-
-```
-$ git flow init
-Which branch should be used for bringing forth production releases?
-   - dev
-   - master
-Branch name for production releases: [master]
-
-Which branch should be used for integration of the "next release"?
-   - dev
-Branch name for "next release" development: [] dev
-
-How to name your supporting branch prefixes?
-Feature branches? [feature/]
-Bugfix branches? [bugfix/]
-Release branches? [release/]
-Hotfix branches? [hotfix/]
-Support branches? [support/]
-Version tag prefix? []
-Hooks and filters directory? [...]
-```
+Next up, head to the repository where you cloned the project and start the initialize GitFlow with the default values: `git flow init -d`.
 
 <br>
 
