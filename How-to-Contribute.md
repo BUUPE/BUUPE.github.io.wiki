@@ -1,49 +1,54 @@
-In order to allow multiple people to participate in the improvement of this project, we are making use of git-flow alongside specific enforced rules on Pull Requests. Before you even start making changes make sure you setup git-flow as described below.
+In order to allow multiple people to participate in the improvement of this project, we are making use of git's branch functionality, however, due to the issues that it can sometimes cause, we will not be making use of gitflow, nevertheless, you should follow the indications bellow before even attempting to contribute.
 
 <br>
 
-## Installing
-Start by installing git-flow according to your specific OS:
-- macOS `brew install git-flow-avh`
-- Macports `port install git-flow-avh`
-- Linux `apt-get install git-flow`
-- Windows (Cygwin) `wget -q -O - --no-check-certificate https://raw.github.com/petervanderdoes/gitflow-avh/develop/contrib/gitflow-installer.sh install stable | bash`
+## Setting Up Branches
+Every new feature/addition should have its own branch, so that after it's done and reviewed it can be merged with master/dev.
 
-If you're on windows make sure you have [Cygwin](https://cygwin.com/install.html) installed.
+To start your own branch, head to the main repository page here on GitHub, click the `Branch` button:
+![](https://i.imgur.com/xLNJQbU.png)
 
-<br>
+Now you should assure that you are on the master branch, if so, proceed to search the name of the new branch you want to create, and click `Create Branch`:
+![](https://i.imgur.com/pGq00cb.png)
 
-## Setup
-Next up, head to the repository where you cloned the project and start the initialize GitFlow with the default values: `git flow init -d`.
+You should now see that you are on your new branch:
+![](https://i.imgur.com/hEHUmDK.png)
 
-<br>
+Once you've done this, you can return to your local directory for the project, right-click inside the folder and open `git bash`:
 
-## Starting a feature
-In order to start a brand new feature, you'll need to run the command below:
-- `git flow feature start FEATURENAME`
+From then, run `git fetch`, to get the latest branches and updates from the remote source:
+![](https://i.imgur.com/U9zwBMn.png)
 
-Then proceed to code and commit to the feature as you are working to assure no data is a loss. Once you are done with coding your feature proceed to publish it to the origin,:
-- `git flow feature publish FEATURENAME`
+Finally, checkout the branch you just created via `git checkout {branchName}`:
+![](https://i.imgur.com/XkFGajt.png)
 
-You might have to pull any recent changes from dev before continuing here, but once you are done head over to the Repository on Github, navigate to the branch named `feature/FEATURENAME` and make a pull request to dev. The codeowners will then proceed to review your code and make any fixes needed and merge the pull request with dev.
+You are now setup and ready to code!
 
 <br>
 
-## Getting a feature
-If you want to grab a specific feature branch from origin use the following command:
-- `git flow feature pull origin FEATURENAME`
+## Committing Changes
+Once you have made some headway into your new feature, you should commit the code to the remote branch, in order to do this, save your work, and open `git bash` again.
 
-Feel free to make any changes/fixes and continue with the regular flow explained above.
+Once you've opened it run `git add .` to stage all modified files for committing:
+![](https://i.imgur.com/Jl7L4h2.png)
+
+Proceed to commit these changes to origin using `git commit -m {commitMessage}`:
+![](https://i.imgur.com/CgjkLCO.png)
+
+Finally, push the changes to the remote branch:
+![](https://i.imgur.com/9Av9bY1.png)
+
+Now you can keep coding without the fear of losing your progress!
 
 <br>
 
 ## Finishing a feature
-You should only finish a feature once your pull request to dev has been accepted and the branches merged, once that is done, you are free to finish the feature locally, also archiving the branch:
-- `git flow feature finish FEATURENAME`
+If you've completed your work and pushed the final changes to Github, you can now proceed to open a pull request up for review.
 
-<br>
+To do so, head to the GitHub page for the project, and you should see a yellow bow with the branch's name and a green button on the left:
+![](https://i.imgur.com/QNfmFms.png)
 
-## Useful links
-If you want to read more into `git-flow` or just general `git` commands, feel free to check out the following links:
-- [git](https://git-scm.com/docs)
-- [git-flow](https://danielkummer.github.io/git-flow-cheatsheet/)
+Click the button, and you will be prompted to open a pull request, fill in the necessary details describing what the pull request contains, and hit `Create Pull Request`:
+![](https://i.imgur.com/HZSQiVC.png)
+
+Once this is done, the CODEOWNERS will review your request, and merge it with master!
