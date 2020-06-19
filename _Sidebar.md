@@ -2,7 +2,12 @@
 - [Installation & Setup](https://github.com/vitorvicente/UPEWebsite/wiki/Installation-&-Setup)
 - [How to Contribute](https://github.com/vitorvicente/UPEWebsite/wiki/How-to-Contribute)
 - [General Guide](https://github.com/vitorvicente/UPEWebsite/wiki/General-Guide)
-- [Main Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
+- [Website](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Website)
   - [Styling](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Styling)
   - [Pages](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Pages)
   - [Components](https://github.com/vitorvicente/UPEWebsite/wiki/Main-Site-Components)
+- Firebase
+  - Authentication
+  - Firestore
+  - Cloud Storage
+  - Functions
