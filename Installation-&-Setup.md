@@ -4,10 +4,11 @@ Before cloning the repository, make sure you have the following prerequisites in
 - [Node.js](https://nodejs.org/en/)
 - [Yarn](https://yarnpkg.com/)
 
-Then just `git clone` the repository, `cd` into it, and install dependencies with `yarn install`.
+Please be aware that you SHOULD install Node 10, as Node 12 is known to have caused problems in running the app.
 
-## Configure variables
-Since the app requires database access to run, along with other sensitive data, you'll need to configure a `.env` file so that the back-end can connect correctly to what it requires. Simply copy `sample.env` into `.env` and fill out the variables. To get this data contact one of the codeowners.
+Once you have installed these two programs, run `git clone https://github.com/BUUPE/homepage.git` and `cd homepage`. Here you should proceed to install all the required dependencies with `yarn install`.
+
+If you plan to work with the Firebase Functions, please refer to this wiki page for the remaining setup.
 
 ## Next Steps
-Once you have everything ready, move onto setting up `git flow`, the tutorial for that can be found in the How to Contribute guide.
+Once you have everything ready, you can move onto learning how to contribute by clicking [here](https://github.com/BUUPE/homepage/wiki/How-to-Contribute).
