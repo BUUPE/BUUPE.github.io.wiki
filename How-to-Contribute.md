@@ -14,9 +14,12 @@ Now you should assure that you are on the master branch, if so, proceed to searc
 ![](https://i.imgur.com/pGq00cb.png)
 
 You should now see that you are on your new branch:
+
 ![](https://i.imgur.com/hEHUmDK.png)
 
 Once you've done this, you can return to your local directory for the project, right-click inside the folder and open `git bash`:
+
+![](https://i.imgur.com/eJF6c13.png)
 
 From then, run `git fetch`, to get the latest branches and updates from the remote source:
 
